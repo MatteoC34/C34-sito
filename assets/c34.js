@@ -299,7 +299,7 @@ $$('form.cform').forEach(form=>{
       if(!r.ok)throw new Error('HTTP '+r.status);
       form.classList.add('sent');ok.hidden=false;ok.focus();
     }catch(err){
-      status.textContent='Invio non riuscito. Riprova tra poco, oppure scrivici a hello@consulting34.com.';
+      status.textContent='Invio non riuscito. Riprova tra poco, oppure scrivici a hello@consulting34stp.com.';
       btn.disabled=false;btn.innerHTML=label;
     }
   });

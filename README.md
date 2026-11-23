@@ -47,7 +47,7 @@ Poi apri <http://localhost:8080>. I link usano percorsi assoluti (`/assets/...`)
 
 ## Modulo di contatto
 
-Il modulo usa Netlify Forms (`name="contatto"`). Le richieste sono consultabili in Netlify → Forms; per riceverle via email attivare Form notifications verso hello@consulting34.com. Antispam: campo trappola `bot-field` e filtro automatico di Netlify.
+Il modulo usa Netlify Forms (`name="contatto"`). Le richieste sono consultabili in Netlify → Forms; per riceverle via email attivare Form notifications verso hello@consulting34stp.com. Antispam: campo trappola `bot-field` e filtro automatico di Netlify.
 
 ## Da completare
 

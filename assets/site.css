@@ -229,7 +229,7 @@ a.cc:hover{background:var(--blue-soft);transform:translateY(-4px)}
 
 /* ---------- glossario: dizionario a due pannelli ---------- */
 .gl-tag{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:5px 10px;border-radius:99px;background:var(--soft)}
-.gl-fiscale{color:var(--ink-2)}.gl-cfo{color:var(--blue)}.gl-ma{color:var(--coral-2)}.gl-startup{color:var(--green)}.gl-clausole{color:#8A5A00}
+.gl-contabile{color:#5B4BC4}.gl-fiscale{color:var(--ink-2)}.gl-cfo{color:var(--blue)}.gl-ma{color:var(--coral-2)}.gl-startup{color:var(--green)}.gl-clausole{color:#8A5A00}
 .gl-dot{width:8px;height:8px;border-radius:50%;background:currentColor;flex:0 0 8px}
 .dz{display:grid;grid-template-columns:330px minmax(0,1fr);gap:24px;align-items:start}
 .dz-side{position:sticky;top:96px;max-height:calc(100vh - 120px);display:flex;flex-direction:column;background:var(--soft);border-radius:28px;padding:14px;min-width:0}
@@ -278,7 +278,7 @@ a.cc:hover{background:var(--blue-soft);transform:translateY(-4px)}
 /* variante con indice orizzontale */
 .dz--top{grid-template-columns:minmax(0,1fr)}
 .dz--top .dz-side{position:static;max-height:none;padding:18px}
-.dz--top .dz-areas{grid-template-columns:repeat(5,minmax(0,1fr))}
+.dz--top .dz-areas{grid-template-columns:repeat(6,minmax(0,1fr))}
 .dz--top .dz-search{max-width:560px}
 .dz--top .dz-h{display:none}
 .dz--top .dz-list{overflow:visible;margin-top:12px}
@@ -344,3 +344,28 @@ a.cc:hover{background:var(--blue-soft);transform:translateY(-4px)}
 @media (max-width:520px){
   .team{grid-template-columns:minmax(0,1fr)}
 }
+
+/* glossario: sottogruppi, schede IRES/IRAP/IVA e tabella di sintesi dei costi */
+.dz-sh{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:14px 0 8px}
+.dz-group>.dz-sh:first-of-type{margin-top:4px}
+.dz-sh:has(+ ul:not(:has(li:not([hidden])))){display:none}
+.dz--top .dz-link--sum{background:var(--blue-soft);color:var(--blue-2);font-weight:600}
+.dz-tax{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0}
+.dz-tax>div{background:var(--soft);border-radius:20px;padding:18px 20px}
+.dz-tax dt{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--blue-2)}
+.dz-tax dd{margin:8px 0 0;font-size:15px;line-height:1.55;color:var(--ink-2)}
+.dz-tbl{overflow-x:auto;border:1px solid var(--line);border-radius:20px}
+.dz-tbl table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+.dz-tbl th,.dz-tbl td{text-align:left;vertical-align:top;padding:11px 14px;border-bottom:1px solid var(--line)}
+.dz-tbl thead th{position:sticky;top:0;background:var(--ink);color:#fff;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.dz-tbl tbody tr:last-child>*{border-bottom:0}
+.dz-tbl tbody tr:nth-child(even){background:var(--soft)}
+.dz-tbl tbody th{font-weight:600;width:30%}
+.dz-tbl tbody th a{color:var(--ink)}
+.dz-tbl tbody th a:hover{color:var(--blue-2)}
+.dz-tbl td{color:var(--ink-2)}
+.dz-note{font-size:13.5px;line-height:1.55;color:var(--muted);max-width:80ch}
+.dz-note a{color:var(--blue-2);text-decoration:underline}
+@media (max-width:1240px){.dz--top .dz-areas{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){.dz-tax{grid-template-columns:minmax(0,1fr)}}
+.hero-simple .lead a{color:var(--blue-2);text-decoration:underline;text-underline-offset:3px}

@@ -1,6 +1,6 @@
 # Sito Consulting/34 STP · www.consulting34.com
 
-Sito statico (HTML, CSS e JavaScript, senza build) pubblicato con Netlify. Usa lo stesso design system di [cfoesterno.com](https://cfoesterno.com) (repository `cfo-esterno-sito`).
+Sito statico (HTML, CSS e JavaScript) pubblicato con Netlify; l'unica build rigenera la pagina dei link utili. Usa lo stesso design system di [cfoesterno.com](https://cfoesterno.com) (repository `cfo-esterno-sito`).
 
 ## Pagine
 
@@ -13,7 +13,7 @@ Sito statico (HTML, CSS e JavaScript, senza build) pubblicato con Netlify. Usa l
 | `/chi-siamo/` | `chi-siamo/index.html` | Lo Studio: team, principi di lavoro, partnership, sede |
 | `/risorse/` | `risorse/index.html` | Approfondimenti (articoli), con filtro per argomento. Con Glossario e Link utili forma la voce di menu "Risorse" |
 | `/<slug-articolo>/` | cartella omonima | 23 articoli migrati dal vecchio blog, stessi indirizzi |
-| `/glossario/` | `glossario/index.html` | Glossario d'impresa: 101 voci in cinque aree (contabile e fiscale, Fractional CFO, M&A, startup e PMI innovative, clausole di investimento), indice per area, ricerca con sinonimi, scheda con riferimento normativo, voci collegate e calcolatori |
+| `/glossario/` | `glossario/index.html` | Glossario d'impresa: oltre 160 voci in sei aree (contabile, fiscale con le schede sulla deducibilità dei costi, Fractional CFO, M&A, startup e PMI innovative, clausole di investimento), indice per area, ricerca con sinonimi, scheda con riferimento normativo, voci collegate e calcolatori |
 | `/link-utili/` | `link-utili/index.html` | Strumenti di calcolo, guide per i Clienti, conti correnti, servizi dello Studio |
 | `/contatti/` | `contatti/index.html` | Recapiti, modulo, sede |
 | `/privacy/`, `/cookie/` | cartelle omonime | Informative |
@@ -28,6 +28,16 @@ Ogni pagina è un file HTML completo: si modifica direttamente, anche dall'edito
 - `assets/c34.css`, `assets/c34.js`, `assets/fonts*`, `assets/logo/`: design system condiviso con cfoesterno.com. Da non modificare qui, per mantenere i due siti allineati.
 - `assets/site.css`, `assets/site.js`: componenti e interazioni specifici di questo sito.
 
+## Come modificare i link utili
+
+I link della pagina `/link-utili/` sono nel file [`dati/link-utili.json`](dati/link-utili.json), non nell'HTML.
+
+1. Apri il file su GitHub e clicca sulla matita (**Edit this file**).
+2. Modifica titolo, descrizione o `url` del link, oppure copia un blocco `{ ... }` per aggiungerne uno (separato da una virgola dal precedente).
+3. **Commit changes** sul branch `main`.
+
+Netlify esegue `strumenti/link_utili.py`, rigenera la pagina e la pubblica in 1-2 minuti. Se il file contiene un errore (virgola mancante, campo vuoto, url senza `https://`) la pubblicazione si ferma, il sito resta com'era e il motivo è scritto nel log del deploy (Netlify → Deploys).
+
 ## Anteprima in locale
 
 ```bash
@@ -39,7 +49,7 @@ Poi apri <http://localhost:8080>. I link usano percorsi assoluti (`/assets/...`)
 ## Pubblicazione su Netlify
 
 1. Netlify → **Add new site** → **Import an existing project** → GitHub → questo repository.
-2. Build command: vuoto. Publish directory: `.` (già impostata in `netlify.toml`).
+2. Build command e publish directory sono già impostati in `netlify.toml` (la build rigenera solo i link utili).
 3. Ogni push sul branch `main` ripubblica il sito.
 
 - `_redirects`: redirect permanenti dai vecchi indirizzi del sito WordPress alle nuove pagine.

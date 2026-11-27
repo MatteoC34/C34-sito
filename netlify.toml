@@ -1,5 +1,7 @@
-# Sito statico: nessuna build, Netlify pubblica la cartella principale del repository.
-# Redirect e intestazioni di sicurezza sono nei file _redirects e _headers
-# (valgono sia con il collegamento a GitHub sia con il caricamento manuale).
+# Sito statico. L'unico passaggio di build rigenera la pagina /link-utili/
+# dal file dati/link-utili.json (modificabile anche dall'editor di GitHub).
+# Se il file contiene un errore la build si ferma e resta online la versione precedente.
+# Redirect e intestazioni di sicurezza sono nei file _redirects e _headers.
 [build]
   publish = "."
+  command = "python3 strumenti/link_utili.py"

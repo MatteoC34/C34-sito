@@ -1,0 +1,80 @@
+{
+  "_come_si_modifica": [
+    "Questo file contiene i link della pagina /link-utili/. Dopo ogni modifica Netlify rigenera la pagina in automatico (1-2 minuti).",
+    "Ogni sezione ha un titolo e un elenco di link. Ogni link ha: etichetta (la riga piccola in alto, es. Guida · PDF), titolo, descrizione, url.",
+    "Campo facoltativo testo_link: il testo in fondo alla scheda. Se manca, viene scritto in automatico (es. Google Drive ↗ o il nome del sito).",
+    "Per aggiungere un link copia un blocco tra parentesi graffe { } e incollalo dopo l'ultimo, separato da una virgola. Le virgolette doppie dentro i testi vanno evitate.",
+    "Se il file contiene un errore, Netlify non pubblica la modifica e il sito resta com'era: il motivo è indicato nel log del deploy."
+  ],
+  "sezioni": [
+    {
+      "titolo": "Strumenti di calcolo",
+      "link": [
+        {
+          "etichetta": "Simulatore",
+          "titolo": "Regime forfettario: calcolo delle imposte",
+          "descrizione": "Stima dell'imposta sostitutiva e dei contributi in base a ricavi e coefficiente di redditività.",
+          "url": "https://forfettarioc34.lovable.app"
+        },
+        {
+          "etichetta": "Simulatore · Jet HR",
+          "titolo": "Costo aziendale di un dipendente",
+          "descrizione": "Stima del costo complessivo per l'impresa a partire dalla retribuzione lorda.",
+          "url": "https://www.jethr.com/strumenti/calcolo-costo-azienda"
+        }
+      ]
+    },
+    {
+      "titolo": "Guide operative per i Clienti",
+      "link": [
+        {
+          "etichetta": "Guida · PDF",
+          "titolo": "Accesso al cassetto fiscale e delega allo Studio",
+          "descrizione": "Procedura per abilitare l'accesso al cassetto fiscale e conferire la delega a Consulting/34 STP.",
+          "url": "https://drive.google.com/file/d/1vC2qIlAhNU09mjBTHnNySRVegPzAdBDZ/view?usp=drive_link"
+        },
+        {
+          "etichetta": "Guida · PDF",
+          "titolo": "Sibill: collegamento dei conti bancari e autofatture",
+          "descrizione": "Come collegare i conti correnti a Sibill e gestire le autofatture.",
+          "url": "https://drive.google.com/file/d/1nW1w2KT-zdNHHkJWihScvlmkZhZl6fAd/view"
+        }
+      ]
+    },
+    {
+      "titolo": "Conti correnti per l'impresa",
+      "link": [
+        {
+          "etichetta": "Conto aziendale",
+          "titolo": "Qonto",
+          "descrizione": "Conto corrente online per imprese e professionisti, collegabile a Sibill.",
+          "url": "https://qonto.com/r/sswbbc"
+        },
+        {
+          "etichetta": "Conto aziendale",
+          "titolo": "Revolut Business",
+          "descrizione": "Conto aziendale online con carte e pagamenti internazionali.",
+          "url": "https://business.revolut.com/signup?promo=B2B-AUG2-26-AR-H3&ext=08aafdb0-f0fa-e213-0280-26b2c460c22d&context=B2B_REFERRAL"
+        }
+      ]
+    },
+    {
+      "titolo": "Servizi dello Studio",
+      "link": [
+        {
+          "etichetta": "Fractional CFO",
+          "titolo": "cfoesterno.com",
+          "descrizione": "Il servizio di Fractional CFO di Consulting/34 STP, con la dimostrazione della piattaforma di reporting.",
+          "url": "https://cfoesterno.com/"
+        },
+        {
+          "etichetta": "Risorse",
+          "titolo": "Glossario d'impresa",
+          "descrizione": "Definizioni, formule ed esempi di contabilità, fisco, finanza d'impresa e M&A.",
+          "url": "/glossario/",
+          "testo_link": "Glossario →"
+        }
+      ]
+    }
+  ]
+}

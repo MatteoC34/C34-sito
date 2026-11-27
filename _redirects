@@ -8,3 +8,6 @@
 /coming-soon/*                 /                                301
 /category/*                    /risorse/                        301
 /author/*                      /chi-siamo/                      301
+
+# file di lavoro non destinati al pubblico
+/strumenti/*                   /404.html                        404

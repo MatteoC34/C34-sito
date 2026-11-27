@@ -371,5 +371,5 @@ a.cc:hover{background:var(--blue-soft);transform:translateY(-4px)}
 @media (max-width:860px){.dz-tax{grid-template-columns:minmax(0,1fr)}}
 .hero-simple .lead a{color:var(--blue-2);text-decoration:underline;text-underline-offset:3px}
 .dz-casi ul{list-style:disc;margin:8px 0 0;padding-left:20px;display:grid;gap:6px;font-size:15px;line-height:1.55;color:var(--ink-2)}
-.person{padding:12px 20px}
+.person{padding:14px 20px;border-radius:20px;align-items:flex-start}
 .person span{white-space:normal;overflow:visible}
